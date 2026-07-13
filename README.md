@@ -1,4 +1,4 @@
-# Brochure Maker
+# Glossy - Brochure Maker
 
 > An AI-powered company brochure generator built with Python and Streamlit.
 
@@ -103,7 +103,6 @@ The app will start at `http://localhost:8501`.
 ├── requirements.txt            # Dependencies for Streamlit Cloud
 ├── packages.txt                 # System libraries for Streamlit Cloud (WeasyPrint deps)
 └── .streamlit/
-    ├── config.toml              # App theme (accent colour, base)
     └── secrets.toml              # API key (not committed)
 ```
 
