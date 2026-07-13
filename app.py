@@ -3,8 +3,8 @@ from openai import OpenAI
 
 from brochure import create_brochure, render_html, render_pdf
 
-st.set_page_config(page_title="Glossy - Brochure Maker", page_icon="📄")
-st.title("📄 Glossy - Brochure Maker")
+st.set_page_config(page_title="Glossy - AI Brochure Maker", page_icon="📄")
+st.title("📄 Glossy - AI Brochure Maker")
 st.caption("Generate a short marketing brochure from any company website.")
 
 # Key comes from Streamlit secrets (set OPENAI_API_KEY in the app's Secrets settings)

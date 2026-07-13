@@ -1,4 +1,4 @@
-# Glossy - Brochure Maker
+# Glossy - AI Brochure Maker
 
 > An AI-powered company brochure generator built with Python and Streamlit.
 
