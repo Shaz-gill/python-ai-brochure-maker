@@ -4,6 +4,10 @@
 
 Brochure Maker turns any company website into a polished, downloadable brochure. Give it a company name and its URL, and it scrapes the site, identifies the most relevant pages (About, Careers, etc.), and uses the OpenAI API to write a short, structured brochure — ready to download as Markdown, styled HTML, or PDF.
 
+**Live Demo:** [glossy.streamlit.app](https://glossy.streamlit.app)
+
+![Game Verse Preview](public/preview.png)
+
 ---
 
 ## Table of Contents
